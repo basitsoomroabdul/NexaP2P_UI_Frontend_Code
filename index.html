@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4f8ff" />
+  <title>NexaP2P | Buy · Sell · Earn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#" data-page="Home">
+      <span class="brand-mark">N</span>
+      <span><strong>NexaP2P</strong><small>Buy · Sell · Earn</small></span>
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn notification" aria-label="Notifications" data-page="Notifications"><i data-lucide="bell"></i><b>3</b></button>
+      <button class="icon-btn" aria-label="Support" data-page="Support"><i data-lucide="headset"></i></button>
+      <button class="profile-btn" data-page="Mine"><img src="https://i.pravatar.cc/80?img=12" alt="Profile"><span class="profile-name">Mahek Lund</span><i data-lucide="chevron-down"></i></button>
+    </div>
+  </header>
+
+  <main id="page-content">
+    <section class="page active" id="page-Home">
+      <section class="hero-banner">
+        <div class="hero-copy">
+          <p class="eyebrow">NEXAP2P · TRUSTED USDT PLATFORM</p>
+          <h1>Trade USDT P2P<br><span>Secure. Fast. Reliable.</span></h1>
+          <p>Buy &amp; Sell USDT with Confidence</p>
+          <button class="hero-cta" data-page="Buy">Start Trading <i data-lucide="arrow-right"></i></button>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="coin"><span>₮</span></div><div class="shield"><i data-lucide="check"></i></div>
+          <div class="spark spark-a"></div><div class="spark spark-b"></div>
+        </div>
+        <div class="slider-dots"><button class="dot active"></button><button class="dot"></button><button class="dot"></button><button class="dot"></button></div>
+      </section>
+
+      <section class="balance-grid">
+        <article class="balance-card"><span class="metric-icon blue"><i data-lucide="wallet"></i></span><div><small>Total Balance</small><strong>1,250.00 <em>USDT</em></strong></div><i class="chevron" data-lucide="chevron-right"></i></article>
+        <article class="balance-card"><span class="metric-icon green"><i data-lucide="arrow-up"></i></span><div><small>Available Balance</small><strong>980.00 <em>USDT</em></strong></div><i class="chevron" data-lucide="chevron-right"></i></article>
+        <article class="balance-card"><span class="metric-icon amber"><i data-lucide="clock-3"></i></span><div><small>Pending Balance</small><strong>270.00 <em>USDT</em></strong></div><i class="chevron" data-lucide="chevron-right"></i></article>
+        <article class="balance-card"><span class="metric-icon violet"><i data-lucide="gift"></i></span><div><small>Today's Earnings</small><strong>48.50 <em>USDT</em></strong></div><i class="chevron" data-lucide="chevron-right"></i></article>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading"><h2>Today's Trading Statistics</h2><button class="text-link" data-page="History">View All <i data-lucide="arrow-right"></i></button></div>
+        <div class="today-grid">
+          <div class="stat-tile mint"><i data-lucide="shopping-cart"></i><span>Buy Amount<strong>2,580.00 <small>USDT</small></strong></span></div>
+          <div class="stat-tile sky"><i data-lucide="file-text"></i><span>Buy Orders<strong>24</strong></span></div>
+          <div class="stat-tile lilac"><i data-lucide="arrow-up-circle"></i><span>Sell Amount<strong>1,720.00 <small>USDT</small></strong></span></div>
+          <div class="stat-tile mint"><i data-lucide="tag"></i><span>Sell Orders<strong>18</strong></span></div>
+          <div class="stat-tile peach"><i data-lucide="trophy"></i><span>Commission<strong>56.20 <small>USDT</small></strong></span></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading"><h2>Order Statistics</h2><button class="text-link" data-page="History">View All <i data-lucide="arrow-right"></i></button></div>
+        <div class="order-grid">
+          <div class="order-stat blue-soft"><i data-lucide="shopping-cart"></i><span>Total Buy Orders<strong>2,450</strong></span></div>
+          <div class="order-stat green-soft"><i data-lucide="shopping-basket"></i><span>Total Sell Orders<strong>1,820</strong></span></div>
+          <div class="order-stat purple-soft"><i data-lucide="check-circle"></i><span>Completed Buys<strong>2,180</strong></span></div>
+          <div class="order-stat teal-soft"><i data-lucide="check-circle"></i><span>Completed Sells<strong>1,590</strong></span></div>
+          <div class="order-stat orange-soft"><i data-lucide="clock"></i><span>Pending Buys<strong>270</strong></span></div>
+          <div class="order-stat purple-soft"><i data-lucide="clock"></i><span>Pending Sells<strong>230</strong></span></div>
+        </div>
+      </section>
+
+      <section class="quick-section">
+        <h2>Quick Actions</h2>
+        <div class="quick-grid">
+          <button class="quick-card q-blue" data-page="Buy"><i data-lucide="shopping-cart"></i><strong>Buy USDT</strong><span>Get Best Offers →</span></button>
+          <button class="quick-card q-green" data-page="Sell"><i data-lucide="upload"></i><strong>Sell USDT</strong><span>Withdraw Now →</span></button>
+          <button class="quick-card q-navy" data-page="My Team"><i data-lucide="users"></i><strong>My Team</strong><span>Grow Together →</span></button>
+          <button class="quick-card q-purple" data-page="Deposit History"><i data-lucide="clock-3"></i><strong>Deposit History</strong><span>View Records →</span></button>
+          <button class="quick-card q-teal" data-page="Withdrawal History"><i data-lucide="wallet"></i><strong>Withdrawal History</strong><span>View Records →</span></button>
+          <button class="quick-card q-gold" data-page="Commission History"><i data-lucide="medal"></i><strong>Commission History</strong><span>Check Rewards →</span></button>
+        </div>
+      </section>
+
+      <section class="bottom-panels">
+        <div class="panel activity-panel">
+          <div class="section-heading"><h2>Recent Transactions</h2><button class="text-link" data-page="History">View All <i data-lucide="arrow-right"></i></button></div>
+          <div class="transaction"><span class="transaction-icon mint"><i data-lucide="shopping-cart"></i></span><div class="transaction-info"><strong>Buy Order #BP202504201234</strong><small>Apr 20, 2025 · 14:32</small></div><b class="positive">+500.00 USDT</b><span class="status success">Completed</span></div>
+          <div class="transaction"><span class="transaction-icon lilac"><i data-lucide="upload"></i></span><div class="transaction-info"><strong>Sell Order #SP202504201233</strong><small>Apr 20, 2025 · 13:50</small></div><b class="negative">−800.00 USDT</b><span class="status warning">Processing</span></div>
+          <div class="transaction"><span class="transaction-icon blue-soft"><i data-lucide="wallet"></i></span><div class="transaction-info"><strong>Deposit via TRC20</strong><small>Apr 20, 2025 · 12:20</small></div><b class="positive">+300.00 USDT</b><span class="status success">Confirmed</span></div>
+          <div class="transaction"><span class="transaction-icon peach"><i data-lucide="gift"></i></span><div class="transaction-info"><strong>Referral Bonus</strong><small>Apr 20, 2025 · 11:10</small></div><b class="positive">+25.00 USDT</b><span class="status info">Credited</span></div>
+        </div>
+        <div class="panel announcements">
+          <div class="section-heading"><h2><i data-lucide="volume-2"></i> Announcements</h2><button class="text-link" data-page="Announcements">View All <i data-lucide="arrow-right"></i></button></div>
+          <article><span></span><div><strong>🎉 Welcome to NexaP2P!</strong><p>Trade USDT securely and earn with our platform.</p><small>Apr 20, 2025</small></div></article>
+          <article><span></span><div><strong>New Referral Bonus Plan</strong><p>Get up to 15% commission from your team.</p><small>Apr 18, 2025</small></div></article>
+          <article><span></span><div><strong>Platform Maintenance</strong><p>Scheduled maintenance on Apr 25, 2025, 02:00 AM UTC.</p><small>Apr 17, 2025</small></div></article>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="page-Buy">
+      <div class="page-title"><div><p class="eyebrow dark-eyebrow">COMPANY-MANAGED OFFERS</p><h1>Buy USDT</h1><p>Select a company offer and deposit USDT using TRC20 or BEP20.</p></div><span class="pill"><i data-lucide="shield-check"></i> Verified company</span></div>
+      <div class="notice"><i data-lucide="info"></i><span>These are NexaP2P company offers, not independent user advertisements. Each confirmed order receives its own deposit address.</span></div>
+      <div class="offer-grid">
+        <article class="offer-card"><div class="offer-top"><span class="offer-label">COMPANY OFFER</span><span class="status success">Available</span></div><h2>500 <small>USDT</small></h2><p>Fixed company buy offer</p><div class="offer-meta"><span>Network options</span><b>TRC20 · BEP20</b></div><div class="offer-meta"><span>Bonus</span><b class="positive">+2.5 USDT</b></div><button class="primary-btn" data-order="500">Select Offer <i data-lucide="arrow-right"></i></button></article>
+        <article class="offer-card"><div class="offer-top"><span class="offer-label">COMPANY OFFER</span><span class="status success">Available</span></div><h2>1,000 <small>USDT</small></h2><p>Fixed company buy offer</p><div class="offer-meta"><span>Network options</span><b>TRC20 · BEP20</b></div><div class="offer-meta"><span>Bonus</span><b class="positive">+7.5 USDT</b></div><button class="primary-btn" data-order="1000">Select Offer <i data-lucide="arrow-right"></i></button></article>
+        <article class="offer-card"><div class="offer-top"><span class="offer-label">COMPANY OFFER</span><span class="status success">Available</span></div><h2>2,500 <small>USDT</small></h2><p>Fixed company buy offer</p><div class="offer-meta"><span>Network options</span><b>TRC20 · BEP20</b></div><div class="offer-meta"><span>Bonus</span><b class="positive">+25 USDT</b></div><button class="primary-btn" data-order="2500">Select Offer <i data-lucide="arrow-right"></i></button></article>
+      </div>
+      <div class="panel history-box"><div class="section-heading"><h2>Recent Buy Orders</h2><span class="muted">Demo records</span></div><div class="table-wrap"><table><thead><tr><th>Order ID</th><th>Amount</th><th>Network</th><th>Date</th><th>Status</th></tr></thead><tbody><tr><td>#NB-20481</td><td>500 USDT</td><td>TRC20</td><td>Today, 10:42</td><td><span class="status success">Completed</span></td></tr><tr><td>#NB-20479</td><td>250 USDT</td><td>BEP20</td><td>Yesterday</td><td><span class="status warning">Verifying</span></td></tr></tbody></table></div></div>
+    </section>
+
+    <section class="page" id="page-Sell">
+      <div class="page-title"><div><p class="eyebrow dark-eyebrow">COMPANY-MANAGED PAYOUTS</p><h1>Sell USDT</h1><p>Submit a sell request. The company admin reviews and processes payouts.</p></div><span class="pill"><i data-lucide="shield-check"></i> Secure payout</span></div>
+      <div class="sell-layout"><div class="panel sell-form"><h2>Create Sell Order</h2><label>Available balance</label><div class="available-balance">980.00 <small>USDT</small></div><label for="sellAmount">Sell amount (USDT)</label><input id="sellAmount" type="number" min="10" max="980" placeholder="Enter amount e.g. 100"><label>Blockchain network</label><div class="network-choice"><label><input type="radio" name="network" value="TRC20" checked><span>TRC20 <small>Tron network</small></span></label><label><input type="radio" name="network" value="BEP20"><span>BEP20 <small>BNB Smart Chain</small></span></label></div><label for="walletAddress">Receiving wallet address</label><input id="walletAddress" placeholder="Enter your USDT wallet address"><div class="payout-summary"><span>Estimated fee</span><b>0.00 USDT</b><span>You will receive</span><b id="payoutAmount">0.00 USDT</b></div><button class="primary-btn full" id="submitSell">Submit Sell Request</button><p class="form-hint">Your requested amount is reserved after successful submission. Payout is subject to admin review.</p></div><div class="panel info-panel"><i data-lucide="lock-keyhole"></i><h3>Secure company payout</h3><p>Check your receiving address and network carefully. The company will process approved requests and add the blockchain transaction hash to your order history.</p><ul><li>USDT only</li><li>TRC20 and BEP20 supported</li><li>Admin approval required</li></ul></div></div>
+    </section>
+
+    <section class="page" id="page-My Team">
+      <div class="page-title"><div><p class="eyebrow dark-eyebrow">REFERRAL PROGRAM</p><h1>My Team</h1><p>Grow your network and track eligible team rewards.</p></div></div>
+      <div class="team-summary"><div><small>Total Team Members</small><strong>248</strong></div><div><small>Active Members</small><strong>186</strong></div><div><small>Team Volume</small><strong>18,420 <em>USDT</em></strong></div><div><small>All-time Commission</small><strong>426.80 <em>USDT</em></strong></div></div>
+      <div class="panel referral-panel"><h2>Your Referral Link</h2><p>Share your unique link with friends. Eligible rewards are calculated from configured program rules.</p><div class="copy-row"><input readonly id="refLink" value="https://nexap2p.example/register?ref=NX24801"><button class="primary-btn" id="copyRef"><i data-lucide="copy"></i> Copy Link</button></div></div>
+      <div class="panel"><div class="section-heading"><h2>Level-wise Team</h2><span class="muted">Unlimited levels supported</span></div><div class="level-list"><div><b>Level 1</b><span>24 members</span><strong>126.40 USDT</strong></div><div><b>Level 2</b><span>58 members</span><strong>98.20 USDT</strong></div><div><b>Level 3</b><span>72 members</span><strong>74.60 USDT</strong></div><div><b>Level 4+</b><span>94 members</span><strong>127.60 USDT</strong></div></div></div>
+    </section>
+
+    <section class="page" id="page-Mine">
+      <div class="page-title"><div><p class="eyebrow dark-eyebrow">ACCOUNT & WALLET</p><h1>My Account</h1><p>Manage your profile, wallet and platform records.</p></div></div>
+      <div class="profile-card"><img src="https://i.pravatar.cc/100?img=12" alt="Mahek Lund"><div><h2>Mahek Lund</h2><p>User ID: NX24801 · <span class="positive">Active account</span></p><small>Member since April 2025</small></div><button class="outline-btn">Edit Profile</button></div>
+      <div class="mine-grid"><button data-page="Buy History"><i data-lucide="shopping-cart"></i><span>Buy History</span><i data-lucide="chevron-right"></i></button><button data-page="Sell History"><i data-lucide="upload"></i><span>Sell History</span><i data-lucide="chevron-right"></i></button><button data-page="Deposit History"><i data-lucide="arrow-down-to-line"></i><span>Deposit History</span><i data-lucide="chevron-right"></i></button><button data-page="Withdrawal History"><i data-lucide="arrow-up-from-line"></i><span>Withdrawal History</span><i data-lucide="chevron-right"></i></button><button data-page="Commission History"><i data-lucide="gift"></i><span>Commission History</span><i data-lucide="chevron-right"></i></button><button data-page="Security Settings"><i data-lucide="shield"></i><span>Security Settings</span><i data-lucide="chevron-right"></i></button><button data-page="Notifications"><i data-lucide="bell"></i><span>Notifications</span><i data-lucide="chevron-right"></i></button><button data-page="Support"><i data-lucide="headset"></i><span>Customer Support</span><i data-lucide="chevron-right"></i></button></div>
+    </section>
+
+    <section class="page" id="page-Other"><div class="page-title"><div><p class="eyebrow dark-eyebrow">NEXAP2P</p><h1 id="otherTitle">Activity</h1><p>This section is a frontend navigation placeholder.</p></div></div><div class="panel placeholder"><i data-lucide="layers"></i><h2 id="otherHeading">Your records</h2><p>Connect this screen to your backend API and database to display live records, filters and status updates.</p><button class="primary-btn" data-page="Home">Back to Home</button></div></section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-page="Home"><i data-lucide="house"></i><span>Home</span></button>
+    <button class="nav-item" data-page="Buy"><i data-lucide="shopping-cart"></i><span>Buy</span></button>
+    <button class="nav-item team-nav" data-page="My Team"><i data-lucide="users"></i><span>My Team</span></button>
+    <button class="nav-item" data-page="Sell"><i data-lucide="upload"></i><span>Sell</span></button>
+    <button class="nav-item" data-page="Mine"><i data-lucide="user-round"></i><span>Mine</span></button>
+  </nav>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="orderModal"><div class="modal"><button class="modal-close" id="closeModal"><i data-lucide="x"></i></button><p class="eyebrow dark-eyebrow">NEW COMPANY BUY ORDER</p><h2 id="modalAmount">500 USDT</h2><p>Your order preview is ready. Choose a network to continue.</p><label>Deposit network</label><select id="buyNetwork"><option>TRC20</option><option>BEP20</option></select><div class="notice"><i data-lucide="info"></i><span>A unique deposit address must be generated securely by the backend for the assigned order. This demo does not create real deposit addresses or accept payments.</span></div><button class="primary-btn full" id="confirmBuy">Continue to Order Details</button></div></div>
+<script src="app.js"></script>
+</body>
+</html>
